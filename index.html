@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ContentVib</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="brand">ContentVib</h1>
+      <button id="menuToggle" class="menu-toggle" aria-label="Abrir menu">☰</button>
+      <nav id="mainNav" class="main-nav" aria-label="Navegação principal">
+        <a href="#home">Home</a>
+        <a href="#dicas">Dicas</a>
+        <a href="#videos">Vídeos</a>
+        <a href="#blog">Blog</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero container">
+      <div class="hero-content">
+        <h2>Aprenda. Crie. Cresça nas redes.</h2>
+        <p>Ferramentas, tutoriais e vídeos selecionados para elevar sua presença online.</p>
+        <a class="btn" href="#dicas">Começar</a>
+      </div>
+      <img class="hero-illustration" src="https://via.placeholder.com/420x280?text=ContentVib" alt="Ilustração ContentVib">
+    </section>
+
+    <section id="dicas" class="container card-grid">
+      <article class="card">
+        <h3>Planejamento de Conteúdo</h3>
+        <p>Como estruturar uma semana de posts para manter consistência e engajamento.</p>
+        <a class="card-link" href="#">Ler mais</a>
+      </article>
+
+      <article class="card">
+        <h3>Reels & Shorts</h3>
+        <p>Técnicas rápidas para aumentar alcance em vídeos curtos.</p>
+        <a class="card-link" href="#">Ler mais</a>
+      </article>
+
+      <article class="card">
+        <h3>SEO para Vídeo</h3>
+        <p>Otimize títulos, descrições e thumbnails para mais visualizações.</p>
+        <a class="card-link" href="#">Ler mais</a>
+      </article>
+    </section>
+
+    <section id="videos" class="container">
+      <h2>Vídeos Curados</h2>
+      <p class="muted">Seleção manual de vídeos inspiradores. Para integrar APIs (YouTube/TikTok) depois.</p>
+
+      <div class="videos-grid" id="videosGrid">
+        <!-- Cards populados por JS -->
+      </div>
+    </section>
+
+    <section id="blog" class="container">
+      <h2>Blog</h2>
+      <div class="blog-list" id="blogList">
+        <!-- Exemplo estático; iremos adicionar posts via Markdown/HTML depois -->
+        <article class="blog-item">
+          <h3>Como criar thumbnails que convertem</h3>
+          <p>Pequenas mudanças na thumbnail podem aumentar CTR — veja 5 dicas rápidas.</p>
+          <a href="#" class="card-link">Ler</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contato" class="container contact-section">
+      <h2>Contato</h2>
+      <p>Envie suas dúvidas, sugestões ou parcerias.</p>
+
+      <form id="contactForm" class="contact-form" novalidate>
+        <label>
+          Nome
+          <input id="name" name="name" type="text" required minlength="2" placeholder="Seu nome">
+        </label>
+
+        <label>
+          Email
+          <input id="email" name="email" type="email" required placeholder="seu@exemplo.com">
+        </label>
+
+        <label>
+          Mensagem
+          <textarea id="message" name="message" required minlength="10" placeholder="Sua mensagem"></textarea>
+        </label>
+
+        <div class="form-actions">
+          <button type="submit" class="btn">Enviar</button>
+          <button type="button" id="resetBtn" class="btn btn-ghost">Limpar</button>
+        </div>
+
+        <p id="formFeedback" class="form-feedback" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> ContentVib • Feito com foco em crescimento.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+      </html>
+      
